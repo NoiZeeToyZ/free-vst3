@@ -8,6 +8,8 @@
   Plugins for your DAW made from the free <b>SynTHBloK</b> modules for <a href="https://vcvrack.com">VCV Rack 2</a> by Liquid Nick<br>
   Same sound as the modules, built for hard techno and acid. Free to use in your music.
 </p>
+<p align="center"><a href="https://donate.stripe.com/3cIaEX3c8cro4CY5AN4sE00"><img src="https://img.shields.io/badge/%E2%99%A5%20Support-NoiZee%20ToyZ-ff8a1e" alt="Support NoiZee ToyZ"></a></p>
+
 
 <p align="center">
   <a href="https://github.com/NoiZeeToyZ/free-vst3/releases/latest"><b>Download the latest release</b></a> ·
